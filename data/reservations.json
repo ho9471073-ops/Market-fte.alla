@@ -1,0 +1,65 @@
+[
+  {
+    "code": "RES-9578",
+    "customerName": "سارة محمود علي",
+    "customerPhone": "01023456789",
+    "deliveryMethod": "pickup",
+    "pickupSlot": "خلال ٤٥ دقيقة (تجهيز فوري)",
+    "items": [
+      {
+        "productId": "dairy-roumy-aged",
+        "nameAr": "جبن رومي قديم بطارخ ممتاز",
+        "unitAr": "١ كجم",
+        "quantity": 1,
+        "unitPriceEgp": 340,
+        "lineTotalEgp": 340
+      },
+      {
+        "productId": "bakery-feteer",
+        "nameAr": "فطير مشلتت بالسمن البلدي",
+        "unitAr": "٧٠٠ جم",
+        "quantity": 1,
+        "unitPriceEgp": 145,
+        "lineTotalEgp": 145
+      }
+    ],
+    "subtotalEgp": 485,
+    "deliveryFeeEgp": 0,
+    "savingsEgp": 35,
+    "totalEgp": 485,
+    "status": "preparing",
+    "createdAt": "2026-12-09T20:35:39.800Z"
+  },
+  {
+    "code": "RES-1042",
+    "customerName": "كريم عبد الرحمن",
+    "customerPhone": "01098765432",
+    "deliveryMethod": "pickup",
+    "pickupSlot": "اليوم — الفترة المسائية (٥:٠٠ م - ٩:٠٠ م)",
+    "notes": "استلام من شباك الحجز السريع بفرع النصر",
+    "items": [
+      {
+        "productId": "dairy-roumy-aged",
+        "nameAr": "جبن رومي قديم بطارخ ممتاز",
+        "unitAr": "١ كجم",
+        "quantity": 1,
+        "unitPriceEgp": 340,
+        "lineTotalEgp": 340
+      },
+      {
+        "productId": "bakery-feteer",
+        "nameAr": "فطير مشلتت بالسمن البلدي",
+        "unitAr": "٧٠٠ جم",
+        "quantity": 1,
+        "unitPriceEgp": 145,
+        "lineTotalEgp": 145
+      }
+    ],
+    "subtotalEgp": 485,
+    "deliveryFeeEgp": 0,
+    "savingsEgp": 35,
+    "totalEgp": 485,
+    "status": "ready",
+    "createdAt": "2026-12-09T09:15:00.000Z"
+  }
+]

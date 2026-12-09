@@ -1,0 +1,6 @@
+{
+  "name": "فتح الله ماركت - فرع النصر",
+  "description": "متجر فتح الله ماركت بفرع النصر سموحة بالإسكندرية: استعراض الأسعار اليومية، حجز البضاعة أونلاين، ومساعد ذكي للرد الفوري على استفسارات العملاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
